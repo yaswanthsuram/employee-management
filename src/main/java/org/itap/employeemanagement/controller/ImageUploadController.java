@@ -67,7 +67,7 @@ public class ImageUploadController {
         } catch (IOException e) {
 
             return ResponseEntity.internalServerError()
-                    .body("Image upload failed");
+                    .body("Image upload failed!! Please try again");
 
         }
     }
